@@ -1,0 +1,9 @@
+pinecone>=11.1.0
+pypdf
+python-docx
+numpy
+pandas
+requests
+python-dotenv
+rank-bm25
+streamlit
